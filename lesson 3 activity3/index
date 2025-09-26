@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+
+<tr>
+
+<th>Sno</th>
+
+<th>Name </th>
+
+<th>Mobile No</th>
+
+<th>Contry </th>
+
+</tr>
+
+<tr>
+
+<td>1.</td>
+
+<td>kokila</td>
+
+<td>99999 99999</td>
+
+<td>india</td>
+
+</tr>
+
+<tr>
+
+<td>2. </td>
+
+<td> Nishtha Singh</td>
+
+<td>88864585665</td>
+
+<td> India</td>
+
+</tr>
+
+<tr>
+
+<td> 3.</td>
+
+<td>shaivya</td>
+
+<td>78787878 787</td>
+
+<td>India</td>
+
+</tr>
+
+</table>
